@@ -1,4 +1,4 @@
-#EndPoints
+# EndPoints
 
 [MCU: create|getAll|getDetails](https://github.com/dfpaulino/mccController-java/wiki/Rest-EndPoints#mcu)
 
@@ -260,9 +260,11 @@ This should update the OCN of the timer on the MCU
         "ddb": "0x0"
     }
     
+
 1. update port value
 
-This should update the OutPut pins of the MCU
+
+   This should update the OutPut pins of the MCU
 
    **Method:** PUT
 
@@ -280,8 +282,10 @@ response:
            "ddb": "0x0"
        }
 
+
 1. update port Data Direction Register
-This does not change the DDR on the MCU, only updates the database
+
+   This does not change the DDR on the MCU, only updates the database
 
 
    **Method:** PUT
@@ -299,24 +303,4 @@ This does not change the DDR on the MCU, only updates the database
     }
 
 
-# ################################
-#
-#      Supported Versions MCU
-# ###############################
-1 ATMEGA32
 
-1.ATMEGA16
-
-
-
-#################################
-#
-#  Types
-#################################
-###MCU
-    "{
-    	"name":"nameX13",
-    	"address":"0xF13",
-    	"model":"ATMEGA32"
-    }"
-    
