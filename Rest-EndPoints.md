@@ -1,72 +1,78 @@
 ## MCC
-1. Add MUC
-    1. POST /mcu
+1. Add MCC
+
+    **METHOD**: POST
+
+    **URI**: /mcu
+
+    **body:** 
     
-    body: MCU (see Types)
+       http://localhost:8080/mcc
     
-    http://localhost:8080/mcc
-    
-    
-      {
-          "created": "21-02-2019 09:24:23",
-          "updated": "21-02-2019 09:24:23",
-          "inUse": true,
-          "id": 1,
-          "name": "nameX13",
-          "address": "F13",
-          "model": "ATMEGA18"
-      }
+         {
+             "created": "21-02-2019 09:24:23",
+             "updated": "21-02-2019 09:24:23",
+             "inUse": true,
+             "id": 1,
+             "name": "nameX13",
+             "address": "F13",
+             "model": "ATMEGA18"
+         }
     
     
     model is a ENUM with the supported MCU
 
-1. GetMcuDetails
-    1. /mcu/{id}inUse=true|false
+1. Get Mcu Details
+
+    **METHOD:** GET
+
+    **URI**:/mcu/{id}?inUse=true|false
+   
     
-    http://localhost:8080/mcc/1?inUse=true
+      http://localhost:8080/mcc/1?inUse=true
     
     
-    {
-        "created": "21-02-2019 09:24:23",
-        "updated": "21-02-2019 09:24:23",
-        "inUse": true,
-        "id": 1,
-        "name": "nameX13",
-        "address": "F13",
-        "model": "ATMEGA18",
-        "timers": [
-            {
-                "created": "21-02-2019 09:24:23",
-                "updated": "21-02-2019 09:24:23",
-                "inUse": true,
-                "id": 1,
-                "name": "timer0",
-                "mode": "FAST_PWM",
-                "outPutCompareRegister": 128,
-                "pwmPc": 50
-            },
-            {
-                "created": "21-02-2019 09:24:23",
-                "updated": "21-02-2019 09:24:23",
-                "inUse": true,
-                "id": 2,
-                "name": "timer1",
-                "mode": "FAST_PWM",
-                "outPutCompareRegister": 128,
-                "pwmPc": 50
-            },
-            {
-                "created": "21-02-2019 09:24:23",
-                "updated": "21-02-2019 09:24:23",
-                "inUse": true,
-                "id": 3,
-                "name": "timer3",
-                "mode": "FAST_PWM",
-                "outPutCompareRegister": 128,
-                "pwmPc": 50
-            }
-        ],
-        "ioPort": [
+        {
+            "created": "21-02-2019 09:24:23",
+            "updated": "21-02-2019 09:24:23",
+            "inUse": true,
+            "id": 1,
+            "name": "nameX13",
+            "address": "F13",
+            "model": "ATMEGA18",
+            "timers": [
+                {
+                    "created": "21-02-2019 09:24:23",
+                    "updated": "21-02-2019 09:24:23",
+                    "inUse": true,
+                    "id": 1,
+                    "name": "timer0",
+                    "mode": "FAST_PWM",
+                    "outPutCompareRegister": 128,
+                    "pwmPc": 50
+                },
+                {
+                    "created": "21-02-2019 09:24:23",
+                    "updated": "21-02-2019 09:24:23",
+                    "inUse": true,
+                    "id": 2,
+                    "name": "timer1",
+                    "mode": "FAST_PWM",
+                    "outPutCompareRegister": 128,
+                    "pwmPc": 50
+                },
+                {
+                    "created": "21-02-2019 09:24:23",
+                    "updated": "21-02-2019 09:24:23",
+                    "inUse": true,
+                    "id": 3,
+                    "name": "timer3",
+                    "mode": "FAST_PWM",
+                    "outPutCompareRegister": 128,
+                    "pwmPc": 50
+                }
+            ],
+            "ioPort": [
             {
                 "inUse": true,
                 "id": 1,
@@ -148,8 +154,12 @@
         ]
     }
     
-1. GetAllMcu
-   1. /mcu/all?inUse=true|false
+1. Get All Mcu
+
+
+    **METHOD:** GET
+
+    **URI**:/mcu/all
   
    http://localhost:8080/mcc/all
   
@@ -227,9 +237,11 @@ This should update the OCN of the timer on the MCU
 
 1. get port info
 
-GET
+  **Method:** GET
 
-http://localhost:8080/port/1
+   **URI:** /port/{id}
+
+   http://localhost:8080/port/1
 
     {
         "inUse": true,
@@ -243,24 +255,31 @@ http://localhost:8080/port/1
 
 This should update the OutPut pins of the MCU
 
-PUT
+   **Method:** PUT
 
-http://localhost:8080/port/1/value?value=ff
+   **body:** empty body
 
-    {
-        "inUse": true,
-        "id": 1,
-        "portName": "PORTA",
-        "value": "0xff",
-        "ddb": "0x0"
-    }
+      http://localhost:8080/port/1/value?value=ff
+
+response:
+
+       {
+           "inUse": true,
+           "id": 1,
+           "portName": "PORTA",
+           "value": "0xff",
+           "ddb": "0x0"
+       }
 
 1. update port Data Direction Register
 This does not change the DDR on the MCU, only updates the database
 
-PUT
 
-http://localhost:8080/port/1/ddr?value=ff
+   **Method:** PUT
+
+   **body:** empty body
+
+   http://localhost:8080/port/1/ddr?value=ff
 
     {
         "inUse": true,
