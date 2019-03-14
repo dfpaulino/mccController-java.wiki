@@ -6,7 +6,7 @@
 
 [Adc: getDetails|Update](https://github.com/dfpaulino/mccController-java/wiki/Rest-EndPoints#adc)
 
-[IOPorts: getDetails|Update](https://github.com/dfpaulino/mccController-java/wiki/Rest-EndPoints#adc)
+[IOPorts: getDetails|Update](https://github.com/dfpaulino/mccController-java/wiki/Rest-EndPoints#io-port)
 ## MCC
 1. Add MCC
 
