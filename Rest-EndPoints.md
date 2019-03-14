@@ -218,15 +218,21 @@
 
 This should update the OCN of the timer on the MCU
 
-        PUT
+   **Method:** PUT
+
+   **URI:** http://localhost:8080/timer/
+
+   **body:**
+
         http://localhost:8080/timer/
+
          {
            "id": 1,
            "mode": "FAST_PWM",
            "outPutCompareRegister": 235
          }
          
-      respose
+  response
       
           {
               "created": "21-02-2019 09:24:23",
@@ -292,15 +298,15 @@ response:
 
    **body:** empty body
 
-   http://localhost:8080/port/1/ddr?value=ff
+      http://localhost:8080/port/1/ddr?value=ff
 
-    {
-        "inUse": true,
-        "id": 1,
-        "portName": "PORTA",
-        "value": "0xff",
-        "ddb": "0xff"
-    }
+       {
+           "inUse": true,
+           "id": 1,
+           "portName": "PORTA",
+           "value": "0xff",
+           "ddb": "0xff"
+       }
 
 
 
