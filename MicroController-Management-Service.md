@@ -22,7 +22,7 @@ Currently we only support 8bit MCC
 next release will suport ATMEGA8/ATINY
 
 # REST END POINTS
-
+[API Documentation](https://github.com/dfpaulino/mccController-java/wiki/Rest-EndPoints)
 # Packet Handler
 
 ## Socket Client Management
