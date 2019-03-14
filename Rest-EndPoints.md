@@ -1,7 +1,8 @@
 #EndPoints
+
 [MCU: create|getAll|getDetails](https://github.com/dfpaulino/mccController-java/wiki/Rest-EndPoints#mcu)
 
-
+[Timer: getDetails|Update](https://github.com/dfpaulino/mccController-java/wiki/Rest-EndPoints#timer)
 ## MCC
 1. Add MCC
 
