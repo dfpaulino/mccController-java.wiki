@@ -7,15 +7,15 @@
     http://localhost:8080/mcc
     
     
-     {
-         `"created": "21-02-2019 09:24:23",`
-         `"updated": "21-02-2019 09:24:23",`
-         `"inUse": true,`
-         `"id": 1,`
-         `"name": "nameX13",`
-        ` "address": "F13",`
-         `"model": "ATMEGA18"`
-     }
+      {
+          "created": "21-02-2019 09:24:23",
+          "updated": "21-02-2019 09:24:23",
+          "inUse": true,
+          "id": 1,
+          "name": "nameX13",
+          "address": "F13",
+          "model": "ATMEGA18"
+      }
     
     
     model is a ENUM with the supported MCU
