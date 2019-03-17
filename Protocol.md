@@ -36,11 +36,11 @@ Basically this Protocol is a Atribute/value pair based, there each attribute/val
 
 # Example
 The following example is a updateReport (Origin MCC) 
-0x01 ->protocolInit
-0x80 0x0e   ->LengthTag + lenght value (14 bytes)
-0x81 0X01  -> Operation UpdateReport
-0x82 0xfa  -> Mcc Address
-0x83 0x7F  -> timer0 value 128
-0x89 0xff   -> PortD value
-0x91 0xff  -> adc7 value 255
-0x00 -> end of frame
+* 0x01 ->protocolInit
+* 0x80 0x0e   ->LengthTag + lenght value (14 bytes)
+* 0x81 0X01  -> Operation UpdateReport
+* 0x82 0xfa  -> Mcc Address
+* 0x83 0x7F  -> timer0 value 128
+* 0x89 0xff   -> PortD value
+* 0x91 0xff  -> adc7 value 255
+* 0x00 -> end of frame
